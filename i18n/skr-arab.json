@@ -1,11 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Tauqeerkhansurani"
 		]
 	},
 	"bs-articleinfo-flyout-categorylinks-title": "ونکیاں",
 	"bs-articleinfo-flyout-lasteditedtime-text": "چھیکڑی تبدیلی",
 	"bs-articleinfo-pagetool-subpages-tooltip": "ذیلی ورقے",
-	"bs-articleinfo-dialog-subpages-title": "ذیلی ورقے"
+	"bs-articleinfo-dialog-subpages-title": "ذیلی ورقے",
+	"bs-articleinfo-desc": "حالت پٹی وچ ورقے بارے معلومات فراہم کریندی ہے",
+	"prefs-articleinfo": "معلومات ورقہ",
+	"bs-articleinfo-newrevision-info-text-reload": "ایں ورقے دا ہک نواں ورژن موجود ہے۔ مہربانی کر تے موجودہ مواد ݙیکھݨ کیتے ورقہ [[:$1|تازہ کرو]]۔"
 }
